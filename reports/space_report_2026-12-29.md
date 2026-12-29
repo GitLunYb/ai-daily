@@ -1,0 +1,174 @@
+# 航天日报 - 2026-12-29
+
+> 共 157 条 · 来源 wechat:0、zhihu:0、github:0、hackernews:116、arxiv:100、reddit:0
+
+## 重点(7+)
+- **[9.7]** [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273) `hackernews` - Intro:
+Every once in a while, you encounter an explanation t
+- **[9.5]** [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) `hackernews` - via nippon.com (568 pts, 277 comments)
+Key discussion points
+- **[9.4]** [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) `hackernews` - via asahilinux.org (546 pts, 229 comments)
+Key discussion po
+- **[9.4]** [Playing chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/) `hackernews` - via alexandershov.github.io (184 pts, 93 comments)
+- **[9.3]** [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) `hackernews` - Just scanning the front-page this morning, and it's a lot of
+- **[9.3]** [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) `hackernews` - via sciencedaily.com (409 pts, 149 comments)
+- **[9.3]** [I'm Exhausted](https://news.ycombinator.com/item?id=51083345) `hackernews` - I'll most likely end this post by blaming everything on AI, 
+- **[9.2]** [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/) `hackernews` - via royalsociety.org (182 pts, 153 comments)
+- **[8.9]** [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) `hackernews` - https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th
+- **[8.9]** [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) `hackernews` - Best solution so far for configuring touch screens for Home 
+- **[8.9]** [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community) `hackernews` - via status.ansible.community (246 pts, 93 comments)
+- **[8.9]** [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238) `hackernews` - TLDR; Code is the most precise behavior specification of a p
+- **[8.8]** [US warship spotted off Cuba as fears of military strike mount](https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/) `hackernews` - via reuters.com (107 pts, 147 comments)
+- **[8.8]** [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) `hackernews` - I've started working on my Commander Keen FPS puzzle quake l
+- **[8.8]** [Tell HN: I am still not convinced](https://news.ycombinator.com/item?id=51092820) `hackernews` - I still don't think AI code output is that great. I don't th
+- **[8.7]** [Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue](https://emeraldbook.org/news/dec-2526-2/) `hackernews` - via emeraldbook.org (124 pts, 55 comments)
+- **[8.6]** [The CIA’s covert playbook in Cuba: An “AMTRUNK” precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent) `hackernews` - via nsarchive.gwu.edu (69 pts, 54 comments)
+- **[8.5]** [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/) `hackernews` - via tianxingwu.github.io (110 pts, 10 comments)
+- **[8.5]** [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge) `hackernews` - via github.com (69 pts, 30 comments)
+- **[8.5]** [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives) `hackernews` - via tomshardware.com (171 pts, 114 comments)
+- **[8.5]** [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr) `hackernews` - via cnn.com (191 pts, 209 comments)
+- **[8.5]** [Doomerism is more exhausting than AI](https://news.ycombinator.com/item?id=51089986) `hackernews` - Over the last week the HN frontpage has been absolutely full
+- **[8.5]** [Attack yourself using DeepSeek API](https://news.ycombinator.com/item?id=51062079) `hackernews` - I wanted to protect myself from AI driven attacks. So the si
+- **[8.4]** [Ask HN: What's with the AI psychosis psyop on this forum these days?](https://news.ycombinator.com/item?id=51076993) `hackernews` - As in the title, I see multiple leading questions in Ask HN 
+- **[8.4]** [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/) `hackernews` - via david.alvarezrosa.com (69 pts, 12 comments)
+- **[8.4]** [Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser](https://nycoverworld.volkopat.me) `hackernews` - When I first came across this project I was wondering what w
+- **[8.4]** [Show HN: OpenSurgery – practice surgery in your browser](https://www.opensurgery.com) `hackernews` - Hi everyone
+I work as a surgical resident in the NHS in the 
+- **[8.4]** [Neural nets, fluids and splats on a 1988 console [video]](https://twitter.com/gandamu_ml/status/2136341459129565560) `hackernews` - via twitter.com (52 pts, 7 comments)
+- **[8.2]** [SpaceX is training a 3.6T looped model on 220k GB300s](https://twitter.com/elonmusk/status/2136508265571721228) `hackernews` - via twitter.com (39 pts, 17 comments)
+- **[8.2]** [Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks) `hackernews` - via surgehq.ai (68 pts, 14 comments)
+- **[8.2]** [Ask HN: What's your optimistic take on software engineering going forward?](https://news.ycombinator.com/item?id=51088098) `hackernews` - There's no shortage of doomerismm about software engineering
+- **[8.2]** [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587) `hackernews` - Thread for 2026: https://news.ycombinator.com/item?id=463851
+- **[8.2]** [Microsoft CEO admits he's not convinced AI is improving people's lives](https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off) `hackernews` - via windowscentral.com (42 pts, 5 comments)
+- **[8.2]** [How to make atomically precise materials](https://playground.thrice.me/mbe/) `hackernews` - via playground.thrice.me (36 pts, 7 comments)
+- **[8.1]** [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/) `hackernews` - via bair.berkeley.edu (43 pts, 9 comments)
+- **[7.9]** [The night sky will change dramatically if SpaceX launches 1M AI data centers](https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers) `hackernews` - via npr.org (23 pts, 13 comments)
+- **[7.7]** [Sam Altman's $30M doomsday prep compound as he prepares for the end times](https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/) `hackernews` - via nypost.com (23 pts, 6 comments)
+
+## 常规(<5)
+- **[4.7]** [A finite Penrose-Ward transform for the Kapustin-Witten equations and boundary data at Nahm poles](https://arxiv.org/abs/2612.43539v1) `arxiv` - By Guangzhen Ren. We construct a finite Penrose--Ward transf
+- **[4.7]** [Learning Temporal and Topological Representations for Nonlinear Time Series Classification Using a Hybrid CNN TDA Fusion Framework](https://arxiv.org/abs/2612.43534v1) `arxiv` - By Niket Girdhar, B Rishab Antosh. Understanding and charact
+- **[4.7]** [Positive Twisted Traces and Hilbert-Space Completions of $K$-Theoretic Coulomb Branch Algebras](https://arxiv.org/abs/2612.43518v1) `arxiv` - By Keke Zhang. For framed linear quivers of type $A$, we pro
+- **[4.7]** [Full asymptotic expansion of the harmonic Berezin transform on the half-space with vertical weights](https://arxiv.org/abs/2612.43517v1) `arxiv` - By Jaroslav Bradík. We study the harmonic Berezin transform 
+- **[4.7]** [Concentration, nondegeneracy, and local uniqueness for a slightly subcritical weighted biharmonic problem](https://arxiv.org/abs/2612.43515v1) `arxiv` - By Shengbing Deng, Peng Liao. We consider the weighted Navie
+- **[4.7]** [LEAP: LLM-Empowered Adaptive Portfolio Discovery for Instance-Aware MILP Configuration](https://arxiv.org/abs/2612.43510v1) `arxiv` - By Ruohong Liu, Xuan He, Yuxin Pan et al. (4 authors). We st
+- **[4.7]** [Learning to sample: generative models for complex statistical physics systems](https://arxiv.org/abs/2612.43498v1) `arxiv` - By Luca Maria Del Bono. Numerical sampling is a central tool
+- **[4.7]** [Finite-time bounds on nonadiabatic transitions and stability of geometric resonance in driven two-level systems](https://arxiv.org/abs/2612.43495v1) `arxiv` - By S. Zhou. We establish finite-time bounds, saturation crit
+- **[4.7]** [PolarityVQA: A Diagnostic Benchmark and Reliability-Aware Protocol for Multi-Object Attribute Binding in Text-to-Image Evaluation](https://arxiv.org/abs/2612.43493v1) `arxiv` - By Jihyun Yu, Mingyeong Song, Jaeyi Sung et al. (7 authors).
+- **[4.7]** [Universal estimates and sharp gradient comparison for subcritical $p$-Laplace equations on manifolds](https://arxiv.org/abs/2612.43489v1) `arxiv` - By Yongheng Han, Linlin Sun, Youde Wang et al. (4 authors). 
+- **[4.7]** [Statistical Inference for Markov Chains with Known Structure](https://arxiv.org/abs/2612.43484v1) `arxiv` - By Lin Fan, Peter W. Glynn. In many applications of Markov c
+- **[4.7]** [Ananke-WorldModel via Contractive 4D Lorentz Dynamics](https://arxiv.org/abs/2612.43483v1) `arxiv` - By Zhongping Ji. Visual planners use learned dynamics to pre
+- **[4.7]** [On some geometric properties of almost complex manifolds](https://arxiv.org/abs/2612.43478v1) `arxiv` - By Haojie Chen, Xiaolan Nie. We study different types of hol
+- **[4.7]** [A James constant criterion for the Kakeya maximal conjecture in three dimensions](https://arxiv.org/abs/2612.43462v1) `arxiv` - By Pingru Duan, Qi Liu. We explore the three-dimensional Kak
+- **[4.7]** [Random attractors and upper semicontinuity for the stochastic fractional Nernst-Planck-Navier-Stokes system with multiplicative white noise](https://arxiv.org/abs/2612.43461v1) `arxiv` - By Jikang Wang, Hui Liu, Rong Rong et al. (4 authors). In th
+- **[4.7]** [Asymptotic scalar curvature radio of ancient Ricci flows](https://arxiv.org/abs/2612.43457v1) `arxiv` - By Chuanhuan Li, Yi Li. We prove that the asymptotic scalar 
+- **[4.7]** [Nuisance-Controlled Learning for Robust Cloth-Changing Gait Recognition](https://arxiv.org/abs/2612.43444v1) `arxiv` - By Egene Chung, Jeongin Kim, Mingyeong Song et al. (7 author
+- **[4.7]** [Transition Affinity: A Unified Notion of Geometry for LLMs and Text Corpora](https://arxiv.org/abs/2612.43441v1) `arxiv` - By Maxime Meyer, Zongmin Li, Yannis Montreuil et al. (5 auth
+- **[4.7]** [Escape from $L$-shaped or Rectangle-shaped Rooms](https://arxiv.org/abs/2612.43438v1) `arxiv` - By Arnob Dey, Shaheena Sultana, Md. Manzurul Hasan et al. (4
+- **[4.7]** [Stability of Spatial Multiple-Access Transmission Processes with Synchronous Multiple Departures](https://arxiv.org/abs/2612.43437v1) `arxiv` - By Mikhail Chebunin, Sergey Foss, Andrey Turlikov. We study 
+- **[4.7]** [A ribbon dioperadic approach to double Poisson pseudoalgebras](https://arxiv.org/abs/2612.43434v1) `arxiv` - By Zhuyang Li. Motivated by the operadic approach to Poisson
+- **[4.7]** [Exploring Shared Emotion Geometry and Cross-Lingual Control through Language Calibration](https://arxiv.org/abs/2612.43431v1) `arxiv` - By Yu-Ling Liao, Sheng-Lun Wei, Hen-Hsen Huang et al. (4 aut
+- **[4.7]** [Koopman-Based Model Predictive Control for Trajectory Tracking of Wheeled Mobile Robots on Slippery Surfaces with Residual Reinforcement Learning](https://arxiv.org/abs/2612.43513v1) `arxiv` - By Ashkan Jelodar, Khalil Alipour, Bahram Tarvirdizadeh et a
+- **[4.7]** [MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?](https://arxiv.org/abs/2612.43443v1) `arxiv` - By Robert Wang, Hejia Geng. A discovery team may need to nom
+- **[4.7]** [FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference](https://arxiv.org/abs/2612.43420v1) `arxiv` - By Huibing Dong, David H. C. Du. Offline LLM batch jobs, suc
+- **[4.7]** [Human-Scene Graph: Agentic Body-Aware Spatial Reasoning](https://arxiv.org/abs/2612.43410v1) `arxiv` - By Miroslav Purkrabek, Shihao Wu, Xuepeng Shi et al. (4 auth
+- **[4.7]** [AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model](https://arxiv.org/abs/2612.43401v1) `arxiv` - By Harethah Abu Shairah, Shahad Alghannam, Lama Alsaif et al
+- **[4.7]** [Sci-Universe: Scaling Verifiable Scientific Environments via Trajectory Rewinding](https://arxiv.org/abs/2612.43389v1) `arxiv` - By Yuxuan Cai, Jie Zhou, Yutao Yang et al. (31 authors). Aut
+- **[4.7]** [PhysAdapt: A Framework for Physiologically Adaptive Language Models](https://arxiv.org/abs/2612.43380v1) `arxiv` - By Roy Urbach, Roy Segal, Tehila Pelled et al. (4 authors). 
+- **[4.7]** [Autonomous scientific discovery in fluid mechanics using Fluid Research Agent](https://arxiv.org/abs/2612.43379v1) `arxiv` - By Haoran Luo, Zeyu Li, Lihao Zhao. A key challenge in AI-dr
+- **[4.7]** [Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance](https://arxiv.org/abs/2612.43354v1) `arxiv` - By Yiwei Liu, Luwei Yang, Dongliang Zheng. Interactive disam
+- **[4.7]** [Autonomous lens design for real-world tasks through structured optical reasoning](https://arxiv.org/abs/2612.43335v1) `arxiv` - By Jinxin Liu, Yuxuan Gu, Cong Zhou et al. (5 authors). Opti
+- **[4.7]** [When rubric scores hide critical failures in human-AI evaluation](https://arxiv.org/abs/2612.43295v1) `arxiv` - By Thanh Tai Duong, Tran Duc Le. A passing score can conceal
+- **[4.7]** [Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0](https://arxiv.org/abs/2612.43270v1) `arxiv` - By R. D. Karandashov, P. V. Korotkiy, V. F. Semichev. Over t
+- **[4.7]** [SciEnv-Paper: Scaling Verifiable Scientific Environments from 10K+ Top-Tier Papers with Paired Code and Data](https://arxiv.org/abs/2612.43247v1) `arxiv` - By Yuting Shao, Yutao Yang, Jie Zhou et al. (31 authors). Tr
+- **[4.7]** [NMPC-Based Hybrid Offline-Online Trajectory Control for Final Approach to Spinning Space Debris](https://arxiv.org/abs/2612.43238v1) `arxiv` - By Kenta Iizuka, Kentaro Uno, Keisuke Takehana et al. (5 aut
+- **[4.5]** [Ask HN: Do you have a favorite AI model for programming? Why?](https://news.ycombinator.com/item?id=51072284) `hackernews` - There are some folks who claim they only use whatever was re
+- **[4.2]** [Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux](https://github.com/frizzoot/Scuro) `hackernews` - Hello,
+I want to share a project I've been working on called
+- **[4.2]** [Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds](https://arxiv.org/abs/2612.43546v1) `arxiv` - By Yulian Wu, Vincent Y. F. Tan, Xuchuang Wang. We study sto
+- **[4.2]** [LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images](https://arxiv.org/abs/2612.43471v1) `arxiv` - By Jiahao Niu, Xuankai Zhang. Interactive lighting design re
+- **[4.2]** [EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection](https://arxiv.org/abs/2612.43469v1) `arxiv` - By Devashish Chaudhary, Sutharshan Rajasegarar, Shiva Raj Po
+- **[4.2]** [PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?](https://arxiv.org/abs/2612.43456v1) `arxiv` - By Hejia Geng, Jim Chen, Congxing Cai et al. (4 authors). Ca
+- **[4.2]** [$Δ$-Learning Evolution for Chemical Discovery](https://arxiv.org/abs/2612.43427v1) `arxiv` - By David Balcells. Artificial intelligence is rapidly transf
+- **[4.2]** [Relative Weight Allocation: A New Paradigm for Expressivity Analysis](https://arxiv.org/abs/2612.43413v1) `arxiv` - By Ye Su, Chunwei Ma, Deyu Zhou et al. (4 authors). We propo
+- **[4.2]** [From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI](https://arxiv.org/abs/2612.43411v1) `arxiv` - By Zeyu Guo, He Zhu, Yihang Fu et al. (16 authors). Embodied
+- **[4.2]** [Performance Analysis of Amplitude Modulation for Simultaneous Terahertz Information and Power Transfer in LEO Inter-Satellite Links](https://arxiv.org/abs/2612.43404v1) `arxiv` - By Adnan Hanif. Miniaturized satellites operating in low Ear
+- **[4.2]** [Human-Centered Reinforcement Learning](https://arxiv.org/abs/2612.43363v1) `arxiv` - By Stephanie Milani. Artificially intelligent (AI) agents ar
+- **[4.2]** [Scene-SSM: A World-Anchored State Space Memory for Streaming LiDAR Semantic Segmentation](https://arxiv.org/abs/2612.43317v1) `arxiv` - By Sheng-Wei Chan, Hsin-Jui Pan, Chun-Po Shen et al. (6 auth
+- **[4.2]** [Intelligent Electromagnetic Environment Twin for 6G: Autonomous Generation, Control, and Evolution](https://arxiv.org/abs/2612.43287v1) `arxiv` - By Xinwen Chen, Ruisi He, Zhengyu Zhang et al. (5 authors). 
+- **[4.2]** [FreeInference: Serving Agents, with Agents, for Free](https://arxiv.org/abs/2612.43282v1) `arxiv` - By Muxin Tian, William Nixon, Akira van de Groenendaal et al
+- **[4.2]** [Restoring Weather-Degraded and Compressed Images via DCT-Aligned Diffusion and Spectral Quantization](https://arxiv.org/abs/2612.43264v1) `arxiv` - By Wenxuan Fang, Chao Wang, Ziqi Gu et al. (7 authors). Adve
+- **[4.2]** [DAP-R2: Autoregressive Driving Policies via Reinforcement Learning and Test-Time Reflection](https://arxiv.org/abs/2612.43249v1) `arxiv` - By Bin Zhang, Ruixun Liu, Bowen Ye et al. (4 authors). Autor
+- **[4.2]** [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](https://arxiv.org/abs/2612.43235v1) `arxiv` - By Zhangyong Liang, Huanhuan Gao. The design of physical sys
+- **[4.2]** [Crystal Topology as a Prior for Generative Materials Design](https://arxiv.org/abs/2612.43229v1) `arxiv` - By Rundong Yao, Hang Xiao, Yan Chen et al. (8 authors). The 
+- **[4.2]** [Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning](https://arxiv.org/abs/2612.43136v1) `arxiv` - By Xiaohe Li, Kaixin Zhang, Zide Fan et al. (10 authors). St
+- **[4.2]** [Robust Network Coordination through Information: Feasibility, Optimality, and Computation](https://arxiv.org/abs/2612.43069v1) `arxiv` - By Farzaneh Farhadi, Maria Chli. Information design can coor
+- **[4.2]** [OpticSense: Optical Compressive Encoding for Efficient Visual Sensing](https://arxiv.org/abs/2612.43035v1) `arxiv` - By Yiwen Liang, Weidong Cao. Modern visual systems often acq
+- **[4.2]** [Early UV follow-up of gravitational wave events with the Ultraviolet Transient Astronomy Satellite](https://arxiv.org/abs/2612.43031v1) `arxiv` - By R. Weizmann Kiendrebeogo, Sydney C. Leggio, Athena R. Dev
+- **[4.2]** [SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting](https://arxiv.org/abs/2612.43018v1) `arxiv` - By Ido Faran, Nathan S. Netanyahu, Maxim Shoshany. Forecasti
+- **[4.2]** [Spatio-Temporal Transformers For Long Term NDVI Prediction](https://arxiv.org/abs/2612.43013v1) `arxiv` - By Ido Faran, Nathan S. Netanyahu, Elena Roitberg et al. (5 
+- **[4.2]** [TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution](https://arxiv.org/abs/2612.43007v1) `arxiv` - By Ziyang Mai, Yijun Li, Yifan Gong et al. (10 authors). Ins
+- **[4.2]** [Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models](https://arxiv.org/abs/2612.43002v1) `arxiv` - By Mufan Qiu, Sharmi Banerjee, Athanasios Nikolakopoulos et 
+- **[4.2]** [Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering](https://arxiv.org/abs/2612.42942v1) `arxiv` - By Yuwei Cheng, Qiyuan Liu. Question answering over financia
+- **[4.2]** [Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization](https://arxiv.org/abs/2612.43545v1) `arxiv` - By Zikang Yu, Jinbiao Chen, Jiahai Wang et al. (4 authors). 
+- **[4.2]** [What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States](https://arxiv.org/abs/2612.43540v1) `arxiv` - By Junhao Zhang. Two sequences of visual decisions can lead 
+- **[4.2]** [Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?](https://arxiv.org/abs/2612.43522v1) `arxiv` - By Dongsik Yoon, Jongeun Kim, Bogyung Park et al. (5 authors
+- **[4.2]** [Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations](https://arxiv.org/abs/2612.43503v1) `arxiv` - By Hyunjung Byun, Gun Il Kim, Beakcheol Jang. Audio Large La
+- **[4.2]** [Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations](https://arxiv.org/abs/2612.43451v1) `arxiv` - By Haoyang Chen, Thanh Vinh Vo, Tze Yun Leong et al. (4 auth
+- **[4.2]** [Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries](https://arxiv.org/abs/2612.43448v1) `arxiv` - By Akash Mukherjee. Activation probes are now a production s
+- **[4.2]** [Coupled Replay for Selective Inference After Agentic Data Analysis](https://arxiv.org/abs/2612.43409v1) `arxiv` - By Meimei Zhang, Xinang Li, Lu Li et al. (11 authors). An in
+- **[4.2]** [Distributional Bayesian Robust Financial Trading with Adversarial Synthetic Market Data](https://arxiv.org/abs/2612.43403v1) `arxiv` - By Simin Li, Ruixiao Xu, Zihao Mao et al. (13 authors). Stan
+- **[4.2]** [Radon partitions and chiral reconstructions: when do images of $d+2$ points come from a real scene?](https://arxiv.org/abs/2612.43391v1) `arxiv` - By Michael Werman. When do several images of $d+2$ correspon
+- **[4.2]** [A Landscape Theory of Association: Paths and Choices in Representation Space](https://arxiv.org/abs/2612.43353v1) `arxiv` - By Yancheng Li, Tieliang Gong, Yifei Zheng et al. (4 authors
+- **[4.2]** [SLA-UCB: Retargetable LLM Routing Under Request-Level Outcome Constraints](https://arxiv.org/abs/2612.43348v1) `arxiv` - By Song Lai, Shunyu Yao, Ji Cheng. Production LLM routers mu
+- **[4.2]** [Source-Free Adaptive Gaze Estimation by Uncertainty Reduction](https://arxiv.org/abs/2612.43340v1) `arxiv` - By Xin Cai, Jiabei Zeng, Shiguang Shan et al. (4 authors). G
+- **[4.2]** [What Must Be Learned to Adapt? Decision-Directed Identification Under Environment Shift](https://arxiv.org/abs/2612.43326v1) `arxiv` - By Amit Thakur, Mukesh Singhal. A robot may be able to choos
+- **[4.2]** [Same Website, Different Implementations: Rethinking Robustness of Web Agents](https://arxiv.org/abs/2612.43324v1) `arxiv` - By Dongjin Kang, Gunhee Kim. Web agents are increasingly cap
+- **[4.2]** [AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance](https://arxiv.org/abs/2612.43320v1) `arxiv` - By Naresh Tiwari. Autonomous AI agents act: tool calls conve
+- **[4.2]** [Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making](https://arxiv.org/abs/2612.43316v1) `arxiv` - By Naresh Tiwari. LLM agents are moving from summarising mar
+- **[4.2]** [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281v1) `arxiv` - By Benedikt Schink, Matin Urdu, Arian Urdu et al. (11 author
+- **[4.2]** [Quantum-Enhanced Latent Factorization of Tensors for Representation Learning from Neuronal Temporal Networks](https://arxiv.org/abs/2612.43277v1) `arxiv` - By Qu Wang, Yongqing Li, Yaping He et al. (4 authors). In a 
+- **[4.0]** [Musk says SpaceX will transfer two shares to claimed US child accounts](https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/) `hackernews` - via reuters.com (8 pts, 17 comments)
+- **[4.0]** [Sinclair's Mysterious Japanese Laptop](https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop) `hackernews` - via nemanjatrifunovic.substack.com (19 pts, 2 comments)
+- **[4.0]** [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html) `hackernews` - via fractalfir.github.io (19 pts, 2 comments)
+- **[4.0]** [Show HN: Domegle – A decentralized, open-source Omegle alternative](https://news.ycombinator.com/item?id=51095001) `hackernews` - I built Domegle, a decentralized alternative to Omegle that 
+- **[3.8]** [Show HN: Broland – Planetary simulation engine in the browser](https://github.com/adamveld12/broland) `hackernews` - I built this over the last couple of days and am having a gr
+- **[3.8]** [I Am Energised](https://news.ycombinator.com/item?id=51095705) `hackernews` - Most of the sentiment (most recently the “I’m exhausted” pos
+- **[3.8]** [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g) `hackernews` - via github.com (29 pts, 0 comments)
+- **[3.8]** [Hit a Guardrail- File a Chargeback](https://news.ycombinator.com/item?id=51095831) `hackernews` - I was working on my personal website project last night and 
+- **[3.7]** [Student on the hook for $10K after challenging bad grade on ethics exam in court](https://www.cbc.ca/news/canada/ottawa/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethics-exam-in-court-9.7447188) `hackernews` - via cbc.ca (11 pts, 5 comments)
+- **[3.6]** [Trump says US has launched strikes on Cuba in a major escalation](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) `hackernews` - via apnews.com (16 pts, 1 comments)
+- **[3.6]** [Project Skymetal: Google is incrementally porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824) `hackernews` - via github.com (15 pts, 0 comments)
+- **[3.4]** [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html) `hackernews` - via nytimes.com (9 pts, 2 comments)
+- **[3.4]** [In Memoriam: Our Top Clint Eastwood Films](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/) `hackernews` - via arstechnica.com (11 pts, 2 comments)
+- **[3.4]** [Ask HN: Is the anti-Anthropic sentiment manufactured?](https://news.ycombinator.com/item?id=51098158) `hackernews` - A swarm of negative sentiment around Anthropic is obvious to
+- **[3.3]** [Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.](https://news.ycombinator.com/item?id=51057259) `hackernews` - My YouTube algorithm has always had a good smattering of eng
+- **[3.3]** [California Man Sues Meta over Muse Reading Signal Messages](https://reclaimthenet.org/meta-muse-signal-messages-lawsuit-ad-free) `hackernews` - via reclaimthenet.org (6 pts, 0 comments)
+- **[3.1]** [Scientists Discover 'Giant Ring' in Space That Defies the Laws of the Universe](https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/) `hackernews` - via 404media.co (8 pts, 2 comments)
+- **[3.1]** [No point in starting something new](https://news.ycombinator.com/item?id=51086291) `hackernews` - I used to be a founder and my greatest joy was to work on pr
+- **[3.1]** [NASA Goes Picking for SR-71 Parts at Museums as Signs of Blackbird Revival Grow](https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request) `hackernews` - via twz.com (6 pts, 0 comments)
+- **[3.1]** [Sword-wielding owner of Bay Area "squatter removal" service to stand trial](https://www.cbsnews.com/sanfrancisco/news/asap-squatter-removal-burglary-assault-guns-tenant-eviction-san-mateo-county/) `hackernews` - via cbsnews.com (6 pts, 3 comments)
+- **[3.1]** [Cancer treatments leapt forward in 2026](https://www.axios.com/2026/12/27/cancer-vaccines-2026) `hackernews` - via axios.com (11 pts, 0 comments)
+- **[3.1]** [Better Gutenberg (6728 e-books in case you just got an e-reader)](https://bettergutenberg.org/) `hackernews` - via bettergutenberg.org (6 pts, 3 comments)
+- **[3.0]** [What makes typing feel so satisfying?](https://onekeystroke.com/blog/psychology-of-keystrokes) `hackernews` - via onekeystroke.com (6 pts, 4 comments)
+- **[2.8]** [Show HN: ES3D – Making 3D files up to 700 times smaller](https://news.ycombinator.com/item?id=51061491) `hackernews` - ES3D compresses 3D files by sending them as a description of
+- **[2.8]** [Indian courts have more than 50M pending cases – can AI help?](https://www.bbc.com/news/articles/cj93rx4wy4dro) `hackernews` - via bbc.com (6 pts, 2 comments)
+- **[2.8]** [Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing](https://github.com/boristsr/buncha.ai) `hackernews` - Hey all, I have something cool to share back to the communit
+- **[2.8]** [Hockey game made in Three.js and WebGPU](https://playblueline.pages.dev/) `hackernews` - via playblueline.pages.dev (6 pts, 0 comments)
+- **[2.8]** [Nadella on AI: "wonder whether any of this will leave people better off"](https://twitter.com/satyanadella/status/2137211713187713495) `hackernews` - via twitter.com (6 pts, 1 comments)
+- **[2.5]** [Show HN: Apricus – A new open-source browser engine](https://github.com/hey-arofia/apricus-engine) `hackernews` - Apricus Engine is a new browser engine developed by Aro F. R
+- **[2.5]** [Arkansas Supreme Court chief justice suspended amid bar exam scandal](https://abcnews.com/US/arkansas-supreme-court-chief-justice-suspended-amid-bar/story?id=139020642) `hackernews` - via abcnews.com (10 pts, 0 comments)
+- **[2.5]** [ESPC386: An ESP32-Powered PC Emulator](https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/) `hackernews` - via unixism.net (9 pts, 1 comments)
+- **[2.5]** [Curb chemicals linked to infertility, cancer and brain damage, UN urges](https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report) `hackernews` - via theguardian.com (7 pts, 0 comments)
+- **[2.5]** [Tell HN: Why is this running? witr turns 1](https://news.ycombinator.com/item?id=51062643) `hackernews` - Exactly a year ago today, I first introduced witr to the wor
+- **[2.3]** [SK Hynix starts HBM4E mass production early, with 8 layers, not 12](https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer) `hackernews` - via thenextweb.com (6 pts, 0 comments)
+- **[2.3]** [China attempts to exert control in waters east of Taiwan](https://www.cnn.com/2026/12/27/world/video/china-attempts-to-control-in-waters-east-of-taiwan-digvid) `hackernews` - via cnn.com (6 pts, 0 comments)
+- **[2.2]** [Show HN: Temp Transfer – Private File Sharing with AES-256-GCM Encryption](https://temp-transfer.com/) `hackernews` - Temp Transfer is a free file-sharing tool for private, tempo
+- **[2.2]** [Show HN: A map/timeline showing people groups alive at the same time](https://humantimelineproject.pages.dev/) `hackernews` - I've always found it fascinating to think about timeline of 
+- **[2.1]** [Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/) `hackernews` - I trained a 29M parameter model to remove cracks from old pa
+- **[2.0]** [Show HN: Chorus Review – multimodal review to solve the code review bottleneck](https://buildwithchorus.com/review) `hackernews` - Hi HN -
+I'm Ariel, founder at Chorus
+I built Chorus Review b
+
+---
+*规则化兜底生成(LLM 未调用或失败)*
